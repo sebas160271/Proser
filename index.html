@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proser | Productos y Servicios</title>
+  <style>
+    /* -------- ESTILOS GENERALES -------- */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0a0a0a;
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 60px 20px;
+      background: linear-gradient(180deg, #0a0a0a 0%, #111111 100%);
+    }
+
+    /* -------- LOGO -------- */
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 80px;
+      filter: drop-shadow(0 0 10px #00ffff);
+    }
+
+    .logo h1 {
+      font-size: 2.5rem;
+      color: #00ffff;
+      text-shadow: 0 0 20px #00ffff;
+      letter-spacing: 2px;
+    }
+
+    /* -------- TEXTO PRINCIPAL -------- */
+    h2 {
+      font-size: 1.8rem;
+      margin-top: 20px;
+      color: #ffffff;
+      text-shadow: 0 0 10px #ff00ff;
+    }
+
+    p {
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    /* -------- BOTÓN -------- */
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #00ffff, #ff00ff);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 0 15px #00ffff;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      box-shadow: 0 0 25px #ff00ff;
+      transform: scale(1.05);
+    }
+
+    /* -------- PIE DE PÁGINA -------- */
+    footer {
+      margin-top: 50px;
+      padding: 30px;
+      background-color: #111;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    /* -------- ANIMACIÓN DE ENTRADA -------- */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade {
+      animation: fadeIn 1.2s ease forwards;
+    }
+
+    /* -------- RESPONSIVE -------- */
+    @media (max-width: 600px) {
+      .logo h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="fade">
+    <div class="logo">
+      <!-- LOGO DE PROSER -->
+      <img src="logo-proser.svg" alt="Logo Proser">
+      <h1>Proser</h1>
+    </div>
+    <h2>Innovación, estilo y calidad en cada producto y servicio</h2>
+    <p>En <strong>Proser</strong> encontrarás una amplia variedad de artículos modernos y servicios confiables.  
+      Nuestro compromiso es ofrecerte lo mejor, con un toque de energía y color que nos diferencia.</p>
+    <a href="#contacto" class="btn">Contáctanos</a>
+  </header>
+
+  <footer id="contacto">
+    <p>📍 Ubícanos en tu ciudad local | 📞 WhatsApp: +57 300 000 0000</p>
+    <p>© 2025 Proser. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // JS opcional para animación o interacción futura
+    console.log("Sitio cargado correctamente - Proser");
+  </script>
+</body>
+</html>
